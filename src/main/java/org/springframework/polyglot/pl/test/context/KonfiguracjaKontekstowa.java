@@ -16,6 +16,12 @@
 
 package org.springframework.polyglot.pl.test.context;
 
+import org.springframework.context.ApplicationContextInitializer;
+import org.springframework.context.ConfigurableApplicationContext;
+import org.springframework.core.annotation.AliasFor;
+import org.springframework.test.context.ContextConfiguration;
+import org.springframework.test.context.ContextLoader;
+
 import java.lang.annotation.Documented;
 import java.lang.annotation.ElementType;
 import java.lang.annotation.Inherited;
@@ -23,15 +29,8 @@ import java.lang.annotation.Retention;
 import java.lang.annotation.RetentionPolicy;
 import java.lang.annotation.Target;
 
-import org.springframework.context.ApplicationContextInitializer;
-import org.springframework.context.ConfigurableApplicationContext;
-import org.springframework.core.annotation.AliasFor;
-import org.springframework.test.context.ContextConfiguration;
-import org.springframework.test.context.ContextLoader;
-
 /**
- * Polska wersia dla {@link ContextConfiguration @ContextConfiguration}
- * annotacji.
+ * Polska wersia dla {@link ContextConfiguration @ContextConfiguration} annotacji.
  *
  * @author Mark Przemysław Paluch
  * @since 1.0

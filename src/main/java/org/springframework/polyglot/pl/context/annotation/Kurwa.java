@@ -16,17 +16,17 @@
 
 package org.springframework.polyglot.pl.context.annotation;
 
+import org.springframework.context.annotation.Configuration;
+
 import java.lang.annotation.Documented;
 import java.lang.annotation.ElementType;
 import java.lang.annotation.Retention;
 import java.lang.annotation.RetentionPolicy;
 import java.lang.annotation.Target;
 
-import org.springframework.context.annotation.Configuration;
-
 /**
- * Annotacja fundamentalna w jezyku polskim do ekspresji radości, gniewu, rozczarowania i języka naturalnego podczas
- * programowania.
+ * Annotacja fundamentalna w jezyku polskim do ekspresji radości, gniewu, rozczarowania i
+ * języka naturalnego podczas programowania.
  *
  * @author Mark Przemysław Paluch
  * @since 1.0

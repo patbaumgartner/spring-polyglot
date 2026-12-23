@@ -66,5 +66,4 @@ public @interface コンテキストコンフィグ {
 	@AliasFor(annotation = ContextConfiguration.class, attribute = "name")
 	String 名前() default "";
 
-
 }

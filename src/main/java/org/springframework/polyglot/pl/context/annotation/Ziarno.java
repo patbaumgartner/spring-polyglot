@@ -16,16 +16,15 @@
 
 package org.springframework.polyglot.pl.context.annotation;
 
+import org.springframework.beans.factory.support.AbstractBeanDefinition;
+import org.springframework.context.annotation.Bean;
+import org.springframework.core.annotation.AliasFor;
+
 import java.lang.annotation.Documented;
 import java.lang.annotation.ElementType;
 import java.lang.annotation.Retention;
 import java.lang.annotation.RetentionPolicy;
 import java.lang.annotation.Target;
-
-import org.springframework.beans.factory.annotation.Autowire;
-import org.springframework.beans.factory.support.AbstractBeanDefinition;
-import org.springframework.context.annotation.Bean;
-import org.springframework.core.annotation.AliasFor;
 
 /**
  * Polska wersia dla {@link Bean @Bean}.
@@ -41,9 +40,6 @@ public @interface Ziarno {
 
 	@AliasFor(annotation = Bean.class, attribute = "name")
 	String[] nazwa() default {};
-
-	@AliasFor(annotation = Bean.class, attribute = "autowire")
-	Autowire automatycznieZakablowane() default Autowire.NO;
 
 	@AliasFor(annotation = Bean.class, attribute = "initMethod")
 	String metodaInicjująca() default "";
